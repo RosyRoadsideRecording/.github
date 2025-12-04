@@ -1,0 +1,44 @@
+Rosy Rhodes // Sonic Showcase
+Sonic Showcase is an immersive audio portfolio and catalog visualizer for Rosy Roadside Recording.
+It serves as a digital archive for the Rosy Rhodes discography, parsing raw distribution metadata (CSV) to generate a glitch-aesthetic, interactive listening experience. It handles complex UTF-8 stylized typography and maps ISRC/UPC data to preview assets.
+🎵 Featured Discography
+The application automatically renders the following releases from the catalog seed:
+ * Ǿʀɢᴀɴɪᴄ Ǯɴɢɪɴᴇꜱ ᴘᴛ​.​III (2023)
+ * ϴႮͲ ͲᎻᎬᎡᎬ (2021)
+ * Hearin'Sρirit Pt 1: Blinking Out Algol (2015)
+ * Ø (2021)
+✨ Features
+ * Metadata Engine: Parses standard distribution CSV exports (Artist, Title, ISRC, UPC).
+ * Audio Visualization: Interactive HTML5 audio player with waveform simulation.
+ * Typography Support: Full rendering support for stylized Unicode titles (e.g., Aʀɨքɨքʀǟʐօʟɛ).
+ * Responsive Layout: Mobile-first design for roadside recording sessions.
+🚀 Quick Start
+Prerequisites
+ * Node.js v16+
+ * npm or yarn
+Installation
+ * Clone the repository:
+   git clone [https://github.com/rosyrhodesmusic/sonic-showcase.git](https://github.com/rosyrhodesmusic/sonic-showcase.git)
+
+ * Navigate to the directory:
+   cd sonic-showcase
+
+ * Install dependencies:
+   npm install
+
+ * Run the development server:
+   npm run dev
+
+📂 Data Management
+This project uses a CSV-driven architecture. To update the catalog:
+ * Export your distribution metadata.
+ * Place rosyrhodes_releases_catalog.csv in src/data/.
+ * Place rosyrhodes_recordings_metadata.csv in src/data/.
+ * Rebuild the project.
+🛠 Tech Stack
+ * Core: React 18
+ * Styling: Tailwind CSS + Custom CSS Filters
+ * Data: PapaParse (CSV Parsing)
+ * Icons: Lucide React
+📄 License
+Copyright © 2025 Rosy Roadside Recording. All rights reserved.
